@@ -16,7 +16,7 @@
 ## 🛠️ Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,mysql,git,github,vscode" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=c,java,python,html,css,tailwindCSS,js,mysql,git,github,IntelliJ IDEA,vscode" alt="tech stack" />
 </p>
 
 ## 🚀 Featured projects
