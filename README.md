@@ -15,16 +15,16 @@
 
 ## 🛠️ Tech stack
 
-**Languages**<br/>
+**Languages**<tab/>
 <img src="https://skillicons.dev/icons?i=c,java,py,js" alt="C, Java, Python, JavaScript" />
 
-**Frontend**<br/>
+**Frontend**<tab/>
 <img src="https://skillicons.dev/icons?i=html,css,tailwind,react" alt="HTML, CSS, Tailwind CSS, React" />
 
-**Backend and databases**<br/>
+**Backend and databases**<tab/>
 <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
 
-**Tools**<br/>
+**Tools**<tab/>
 <img src="https://skillicons.dev/icons?i=git,github,idea,vscode" alt="Git, GitHub, IntelliJ IDEA, VS Code" />
 
 ## 🚀 Featured projects
