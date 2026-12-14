@@ -9,10 +9,10 @@
 ## 👋 About me
 
 - 🎓 BTech in Computer Science and Engineering at BBIT
-- 🔭 Currently building: **Final_Year_Project**
-- 🌱 Currently learning: **Backend_Development__Exploring_AI_&_ML**
-- 🎯 Looking for: **BACKEND DEVELOPER(internship, collaboration, open source)**
-
+- 🔭 Currently building: **Final Year_Project*ML*
+- 🌱 Currently learning: **Backend Development and Exploring Artificial intelligence (AI) & Machine Learning(ML)**
+- 🎯 Looking for: **Java backend developer internships and open source collaboration**
+  
 ## 🛠️ Tech stack
 
 <p>
