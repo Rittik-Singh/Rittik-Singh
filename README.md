@@ -13,6 +13,11 @@
   <img src="https://img.shields.io/badge/Algorithms-203a43?style=for-the-badge" alt="Algorithms" />
 </p>
 
+<p>
+  <a href="https://leetcode.com/u/rittiksingh/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://www.geeksforgeeks.org/user/rittiksingh/"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
+</p>
+
 ## 👋 About me
 
 - 🎓 BTech in Computer Science and Engineering at BBIT
