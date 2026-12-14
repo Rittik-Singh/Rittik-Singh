@@ -3,31 +3,46 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=BTech+CSE+Student+%40+BBIT;I+build+things+and+learn+by+doing" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=BTech+CSE+Student+%40+BBIT;Aspiring+Java+Backend+Developer;Open+Source+Enthusiast" alt="typing intro" />
 </p>
 
 ## 👋 About me
 
-- 🎓 BTech in Computer Science and Engineering at BBIT
-- 🔭 Currently building: **Final Year Project(Untitled)**
-- 🌱 Currently learning: **Backend Development and Exploring Artificial intelligence (AI) & Machine Learning(ML)**
+- 🎓 BTech CSE student at Budge Budge Institute of Technology (BBIT), Kolkata
+- 💻 Building my foundation in Java backend and full stack development
+- 🔭 Working on projects that solve practical problems
 - 🎯 Looking for: **Java backend developer internships and open source collaboration**
-  
+
 ## 🛠️ Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,java,py,html,css,tailwind,js,mysql,git,github,idea,vscode" alt="tech stack" />
-</p>
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=c,java,py,js" alt="C, Java, Python, JavaScript" />
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,react" alt="HTML, CSS, Tailwind CSS, React" />
+
+**Backend and databases**<br/>
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,idea,vscode" alt="Git, GitHub, IntelliJ IDEA, VS Code" />
 
 ## 🚀 Featured projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Sehat Sangini](https://github.com/Rittik-Singh/YOUR_REPO_1) | AI Powered Disease Awareness Platform (especially focused on Rural and Semi Urban) | MERN STACK |
-| [Waste2Value](https://rittik-singh.github.io/Waste2Value/) | Plastic Waste Management Platform via Reward based| HTML CSS JS|
+| Sehat Sangini | AI-powered disease awareness platform for rural and semi-urban communities | MERN stack |
+| [Waste2Value](https://rittik-singh.github.io/Waste2Value/) | Reward-based plastic waste management platform | HTML, CSS, JavaScript |
 
+## 🌱 Currently focusing on
 
-## 🧠 Core CS
+- Data structures and algorithms
+- Core Java and object-oriented programming
+- Java backend development
+- React and full stack development
+- Exploring artificial intelligence and machine learning
+
+## 🧠 Core CS and DSA
 
 <p>
   <img src="https://img.shields.io/badge/Data_Structures-2c5364?style=for-the-badge" alt="Data Structures" />
