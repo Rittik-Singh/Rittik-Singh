@@ -9,9 +9,9 @@
 ## 👋 About me
 
 - 🎓 BTech in Computer Science and Engineering at BBIT
-- 🔭 Currently building: **YOUR_CURRENT_PROJECT**
-- 🌱 Currently learning: **YOUR_LEARNING_TOPIC**
-- 🎯 Looking for: **YOUR_GOAL (internship, collaboration, open source)**
+- 🔭 Currently building: **Final_Year_Project**
+- 🌱 Currently learning: **Backend_Development__Exploring_AI_&_ML**
+- 🎯 Looking for: **BACKEND DEVELOPER(internship, collaboration, open source)**
 
 ## 🛠️ Tech stack
 
@@ -23,8 +23,8 @@
 
 | Project | What it does | Built with |
 |---|---|---|
-| [YOUR_REPO_1](https://github.com/Rittik-Singh/YOUR_REPO_1) | One line on the problem it solves | Tech used |
-| [YOUR_REPO_2](https://github.com/Rittik-Singh/YOUR_REPO_2) | One line on the problem it solves | Tech used |
+| [Sehat Sangini](https://github.com/Rittik-Singh/YOUR_REPO_1) | AI Powered Disease Awareness Platform (especially focused on Rural and Semi Urban) | MERN STACK |
+| [Waste2Value](https://rittik-singh.github.io/Waste2Value/) | Plastic Waste Management Platform via Reward based| HTML CSS JS|
 
 ## 📊 GitHub activity
 
@@ -35,8 +35,8 @@
 ## 📫 Connect with me
 
 <p>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/rittik-singh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:rittiksingh.developer@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
