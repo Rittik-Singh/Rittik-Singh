@@ -34,6 +34,17 @@
 | Sehat Sangini | AI-powered disease awareness platform for rural and semi-urban communities | MERN stack |
 | [Waste2Value](https://rittik-singh.github.io/Waste2Value/) | Reward-based plastic waste management platform | HTML, CSS, JavaScript |
 
+## 🤖 AI coding assistants
+
+<p>
+  <img src="https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+</p>
+
+I use AI assistants for development work. I'm preparing DSA separately, moving on to advanced topics later.
+
 ## 🌱 Currently focusing on
 
 - Data structures and algorithms
