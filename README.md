@@ -6,6 +6,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=BTech+CSE+Student+%40+BBIT;I+build+things+and+learn+by+doing" alt="typing intro" />
 </p>
 
+## 🧠 Core CS
+
+<p>
+  <img src="https://img.shields.io/badge/Data_Structures-2c5364?style=for-the-badge" alt="Data Structures" />
+  <img src="https://img.shields.io/badge/Algorithms-203a43?style=for-the-badge" alt="Algorithms" />
+</p>
+
 ## 👋 About me
 
 - 🎓 BTech in Computer Science and Engineering at BBIT
