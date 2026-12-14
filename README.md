@@ -18,6 +18,14 @@
   <a href="https://www.geeksforgeeks.org/user/rittiksingh/"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
 </p>
 
+## 🧩 LeetCode activity
+
+<p align="center">
+  <a href="https://leetcode.com/u/rittiksingh/">
+    <img src="https://leetcard.jacoblin.cool/rittiksingh?theme=dark&ext=heatmap" alt="LeetCode stats and activity" />
+  </a>
+</p>
+
 ## 👋 About me
 
 - 🎓 BTech in Computer Science and Engineering at BBIT
