@@ -15,24 +15,24 @@
 
 ## 🛠️ Tech stack
 
-**Languages**<tab/>
+**Languages**<br/>
 <img src="https://skillicons.dev/icons?i=c,java,py,js" alt="C, Java, Python, JavaScript" />
 
-**Frontend**<tab/>
+**Frontend**<br/>
 <img src="https://skillicons.dev/icons?i=html,css,tailwind,react" alt="HTML, CSS, Tailwind CSS, React" />
 
-**Backend and databases**<tab/>
+**Backend and Databases**<br/>
 <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
 
-**Tools**<tab/>
+**Tools**<br/>
 <img src="https://skillicons.dev/icons?i=git,github,idea,vscode" alt="Git, GitHub, IntelliJ IDEA, VS Code" />
 
 ## 🚀 Featured projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| Sehat Sangini | AI-powered disease awareness platform for rural and semi-urban communities | MERN stack |
-| [Waste2Value](https://rittik-singh.github.io/Waste2Value/) | Reward-based plastic waste management platform | HTML, CSS, JavaScript |
+| Sehat Sangini | AI-powered disease awareness platform for rural and semi-urban communities | <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" alt="MongoDB, Express, React, Node.js" /> |
+| [Waste2Value](https://rittik-singh.github.io/Waste2Value/) | Reward-based plastic waste management platform | <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript" /> |
 
 ## 🤖 AI coding assistants
 
